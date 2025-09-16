@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spread Sheet App</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Spread Sheet App</h1>
+            <button id="exportBtn" class="export-btn">Export SpreadSheet</button>
+        </div>
+
+        <div class="spreadsheet-container">
+            <div class="corner-cell"></div>
+            <div class="column-headers" id="columnHeaders"></div>
+            <div class="row-container">
+                <div class="row-headers" id="rowHeaders"></div>
+                <div class="cells-container" id="cellsContainer"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
